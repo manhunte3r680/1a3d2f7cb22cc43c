@@ -1,0 +1,406 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:27.45,0:01:29.01,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:29.09,0:01:31.41,Default,,0,0,0,,The fairies enrolled in Cloud Tower
+Dialogue: 0,0:01:31.49,0:01:34.33,Default,,0,0,0,,to help protect\Nthe next piece of the Codex.
+Dialogue: 0,0:01:34.41,0:01:38.45,Default,,0,0,0,,The Winx could not agree\Nand ended up splitting up.
+Dialogue: 0,0:01:38.53,0:01:40.93,Default,,0,0,0,,Tecna found the location\Nof the Codex,
+Dialogue: 0,0:01:41.01,0:01:44.13,Default,,0,0,0,,but Icy froze her\Nand took the information.
+Dialogue: 0,0:01:44.21,0:01:47.77,Default,,0,0,0,,Now the Codex\Nis within the Trix's grasp.
+Dialogue: 0,0:02:07.93,0:02:10.53,Default,,0,0,0,,Oh! So much witch magic!
+Dialogue: 0,0:02:10.61,0:02:12.33,Default,,0,0,0,,Are we too late?
+Dialogue: 0,0:02:13.89,0:02:15.29,Default,,0,0,0,,GRIFFIN GRUNTS
+Dialogue: 0,0:02:15.37,0:02:16.93,Default,,0,0,0,,What is going on?
+Dialogue: 0,0:02:17.01,0:02:19.05,Default,,0,0,0,,Congratulations, Trix.
+Dialogue: 0,0:02:19.13,0:02:21.41,Default,,0,0,0,,You've just found\Nmy personal spa.
+Dialogue: 0,0:02:21.49,0:02:23.77,Default,,0,0,0,,This isn't the Codex vault?
+Dialogue: 0,0:02:23.85,0:02:25.57,Default,,0,0,0,,I miscalculated?!
+Dialogue: 0,0:02:25.65,0:02:27.29,Default,,0,0,0,,I usually come here to relax.
+Dialogue: 0,0:02:27.37,0:02:29.97,Default,,0,0,0,,But today I came\Nto wait for you three.
+Dialogue: 0,0:02:30.05,0:02:32.25,Default,,0,0,0,,What, you think\Nwe're afraid of you?
+Dialogue: 0,0:02:32.33,0:02:34.05,Default,,0,0,0,,You want to fight?
+Dialogue: 0,0:02:34.13,0:02:36.01,Default,,0,0,0,,You'll be fighting all of us!
+Dialogue: 0,0:02:37.17,0:02:39.17,Default,,0,0,0,,Total darkness!
+Dialogue: 0,0:02:39.25,0:02:40.65,Default,,0,0,0,,Sunbeam!
+Dialogue: 0,0:02:42.01,0:02:43.93,Default,,0,0,0,,They got away!
+Dialogue: 0,0:02:44.01,0:02:47.17,Default,,0,0,0,,Forget about them.\NWe have to help Bloom.
+Dialogue: 0,0:02:49.25,0:02:52.29,Default,,0,0,0,,Alright. Take it easy. There.
+Dialogue: 0,0:02:54.21,0:02:57.77,Default,,0,0,0,,Griffin used a spell\Nto cure your blindness.
+Dialogue: 0,0:02:57.85,0:03:00.73,Default,,0,0,0,,Oh...I feel terrible.
+Dialogue: 0,0:03:00.81,0:03:03.65,Default,,0,0,0,,Well, serves you right\Nfor taking on the Trix all alone.
+Dialogue: 0,0:03:04.85,0:03:06.45,Default,,0,0,0,,Nicely done, Stella.
+Dialogue: 0,0:03:06.53,0:03:08.45,Default,,0,0,0,,Give her flak\Nas soon as she comes to.
+Dialogue: 0,0:03:08.53,0:03:11.77,Default,,0,0,0,,No, Stella's right.\NI shouldn't have run off on my own.
+Dialogue: 0,0:03:11.85,0:03:13.69,Default,,0,0,0,,Yeah, well...Live and learn!
+Dialogue: 0,0:03:13.77,0:03:15.13,Default,,0,0,0,,It's okay. Don't worry about it.
+Dialogue: 0,0:03:15.21,0:03:16.61,Default,,0,0,0,,This is all my fault.
+Dialogue: 0,0:03:16.69,0:03:19.13,Default,,0,0,0,,If it weren't for me,\Nnone of this would have happened.
+Dialogue: 0,0:03:19.21,0:03:21.01,Default,,0,0,0,,Well, I hope\Nyou've learned your lesson.
+Dialogue: 0,0:03:21.09,0:03:23.69,Default,,0,0,0,,Well, you'll never see me go off\Non my own, that's for sure...
+Dialogue: 0,0:03:23.77,0:03:25.93,Default,,0,0,0,,- ALL: Stella!\N- What?
+Dialogue: 0,0:03:26.01,0:03:28.13,Default,,0,0,0,,Oopsie... Sorry.
+Dialogue: 0,0:03:40.45,0:03:42.21,Default,,0,0,0,,I hate this!
+Dialogue: 0,0:03:42.29,0:03:45.45,Default,,0,0,0,,How could Griffin be so pathetic\Nas to team up with the Fairies?
+Dialogue: 0,0:03:45.53,0:03:48.01,Default,,0,0,0,,Finding the Codex is useless\Nif they're guarding it.
+Dialogue: 0,0:03:48.09,0:03:50.69,Default,,0,0,0,,We can't take on Griffin\Nand the fairies at the same time.
+Dialogue: 0,0:03:50.77,0:03:52.25,Default,,0,0,0,,Why not? We should've tried.
+Dialogue: 0,0:03:52.33,0:03:53.77,Default,,0,0,0,,No, it's pointless.
+Dialogue: 0,0:03:53.85,0:03:56.01,Default,,0,0,0,,We beat Bloom\Nand those other two easy enough.
+Dialogue: 0,0:03:56.09,0:03:59.01,Default,,0,0,0,,That's right.\NSo, why weren't the Winx together?
+Dialogue: 0,0:03:59.09,0:04:00.13,Default,,0,0,0,,I'm not sure.
+Dialogue: 0,0:04:00.21,0:04:03.01,Default,,0,0,0,,But if they keep this up,\Nwe'll pick them off.
+Dialogue: 0,0:04:03.09,0:04:04.57,Default,,0,0,0,,One after another.
+Dialogue: 0,0:04:04.65,0:04:08.25,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:04:18.85,0:04:20.97,Default,,0,0,0,,Musa, are you awake?
+Dialogue: 0,0:04:25.01,0:04:26.77,Default,,0,0,0,,Well, nice talking to you...
+Dialogue: 0,0:04:51.25,0:04:52.93,Default,,0,0,0,,Good morning!
+Dialogue: 0,0:04:53.01,0:04:55.21,Default,,0,0,0,,I hope everyone is feeling better.
+Dialogue: 0,0:04:55.29,0:04:56.33,Default,,0,0,0,,Yes, ma'am.
+Dialogue: 0,0:04:56.41,0:04:59.29,Default,,0,0,0,,(YAWN)\NNo sleep for two nights...
+Dialogue: 0,0:04:59.37,0:05:02.29,Default,,0,0,0,,Good. Now, listen closely.
+Dialogue: 0,0:05:02.37,0:05:04.73,Default,,0,0,0,,I've discovered how the Trix\Nare getting around.
+Dialogue: 0,0:05:04.81,0:05:06.53,Default,,0,0,0,,They have help from Cloud Tower.
+Dialogue: 0,0:05:06.61,0:05:08.49,Default,,0,0,0,,FLORA: That's right!\NCloud Tower is alive!
+Dialogue: 0,0:05:08.57,0:05:10.49,Default,,0,0,0,,TECNA: But...\Nhow are they controlling it?
+Dialogue: 0,0:05:10.57,0:05:13.69,Default,,0,0,0,,There's a spell. However,\Nthey cannot move through the walls
+Dialogue: 0,0:05:13.77,0:05:15.89,Default,,0,0,0,,without me knowing about it.
+Dialogue: 0,0:05:17.01,0:05:19.17,Default,,0,0,0,,Maybe they've increased\Nthe spell's strength
+Dialogue: 0,0:05:19.25,0:05:20.89,Default,,0,0,0,,with the power they got from Darkar.
+Dialogue: 0,0:05:20.97,0:05:23.29,Default,,0,0,0,,Yes, I've come\Nto that same conclusion.
+Dialogue: 0,0:05:23.37,0:05:24.37,Default,,0,0,0,,Wait!
+Dialogue: 0,0:05:24.45,0:05:27.01,Default,,0,0,0,,Didn't I hear you say the Trix\Ncan move through the walls?
+Dialogue: 0,0:05:27.09,0:05:29.05,Default,,0,0,0,,That means\Nthey can just show up anywhere.
+Dialogue: 0,0:05:29.13,0:05:31.05,Default,,0,0,0,,It'll be okay, Lucy.
+Dialogue: 0,0:05:31.13,0:05:33.05,Default,,0,0,0,,Now, in order for you\Nto track them,
+Dialogue: 0,0:05:33.13,0:05:35.33,Default,,0,0,0,,I've made these ruby coins.
+Dialogue: 0,0:05:36.49,0:05:37.49,Default,,0,0,0,,Hmph!
+Dialogue: 0,0:05:38.73,0:05:40.89,Default,,0,0,0,,Ooh! Pretty!
+Dialogue: 0,0:05:40.97,0:05:43.33,Default,,0,0,0,,The coins will light up\Nif a spell is being used
+Dialogue: 0,0:05:43.41,0:05:44.97,Default,,0,0,0,,to control the Tower in your area.
+Dialogue: 0,0:05:45.05,0:05:48.81,Default,,0,0,0,,MUSA: So, we just split up and track\Ndown the Trix with these coins?
+Dialogue: 0,0:05:48.89,0:05:50.65,Default,,0,0,0,,But how will we keep in touch?
+Dialogue: 0,0:05:50.73,0:05:54.05,Default,,0,0,0,,Lady Griffin, we'll need a way\Nto communicate with each other.
+Dialogue: 0,0:05:54.13,0:05:55.13,Default,,0,0,0,,Simple enough.
+Dialogue: 0,0:05:55.21,0:05:58.09,Default,,0,0,0,,If the Trix are capable of getting\NCloud Tower to work for them,
+Dialogue: 0,0:05:58.17,0:05:59.61,Default,,0,0,0,,so are you!
+Dialogue: 0,0:05:59.69,0:06:01.17,Default,,0,0,0,,Exclamo!
+Dialogue: 0,0:06:02.93,0:06:05.61,Default,,0,0,0,,So, we just talk into\Nthat weird thing, is that it?
+Dialogue: 0,0:06:05.69,0:06:08.53,Default,,0,0,0,,Yes, and your friends\Nwill be able to hear you.
+Dialogue: 0,0:06:12.33,0:06:15.21,Default,,0,0,0,,That is so sweet of them!
+Dialogue: 0,0:06:15.29,0:06:17.09,Default,,0,0,0,,Those fairies are splitting up?
+Dialogue: 0,0:06:17.17,0:06:19.29,Default,,0,0,0,,Let's make sure they stay that way.
+Dialogue: 0,0:06:23.29,0:06:25.81,Default,,0,0,0,,Layla, do you think\Nwe might be lost?
+Dialogue: 0,0:06:25.89,0:06:28.33,Default,,0,0,0,,I'm not sure if Cloud Tower\Nis supposed to look like this.
+Dialogue: 0,0:06:28.41,0:06:30.97,Default,,0,0,0,,Well, the Trix control things\Naround here, so...
+Dialogue: 0,0:06:31.05,0:06:33.65,Default,,0,0,0,,Y-you don't think\Nthey're close by, do you?
+Dialogue: 0,0:06:33.73,0:06:34.93,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:06:35.01,0:06:37.09,Default,,0,0,0,,I keep this handy\Nfor close encounters
+Dialogue: 0,0:06:37.17,0:06:40.29,Default,,0,0,0,,but they mostly\Ncome out at night...Mostly.
+Dialogue: 0,0:06:40.37,0:06:41.85,Default,,0,0,0,,The coin!
+Dialogue: 0,0:06:44.25,0:06:45.65,Default,,0,0,0,,- Huh?\N- What's happening?
+Dialogue: 0,0:06:48.01,0:06:49.05,Default,,0,0,0,,SCARED GASPS
+Dialogue: 0,0:06:50.21,0:06:52.25,Default,,0,0,0,,My! Aren't we jumpy today?
+Dialogue: 0,0:06:52.33,0:06:54.33,Default,,0,0,0,,Layla, I didn't expect\Nsomeone of your mettle
+Dialogue: 0,0:06:54.41,0:06:56.01,Default,,0,0,0,,to be reacting like this.
+Dialogue: 0,0:06:56.09,0:06:59.73,Default,,0,0,0,,Yeah, I'm just feeling a little\Nnervous today, for some reason.
+Dialogue: 0,0:06:59.81,0:07:01.25,Default,,0,0,0,,Well, you try to stay calm
+Dialogue: 0,0:07:01.33,0:07:03.29,Default,,0,0,0,,and if you see anything,\Ncontact the others.
+Dialogue: 0,0:07:03.37,0:07:04.85,Default,,0,0,0,,I'll go check on them.
+Dialogue: 0,0:07:04.93,0:07:07.69,Default,,0,0,0,,Hope she checks on Stella next.\NShe could use the scare!
+Dialogue: 0,0:07:21.05,0:07:24.17,Default,,0,0,0,,Stormy's been here.\NI recognize her lack of style.
+Dialogue: 0,0:07:24.25,0:07:26.49,Default,,0,0,0,,Speaking of style,\Nthat broken glass reminds me
+Dialogue: 0,0:07:26.57,0:07:29.09,Default,,0,0,0,,of the sequins\Nin Chiffon's winter collection.
+Dialogue: 0,0:07:37.57,0:07:40.57,Default,,0,0,0,,This kind of search is too slow.\NThere's got to be a better way.
+Dialogue: 0,0:07:40.65,0:07:43.81,Default,,0,0,0,,Don't look at me! Apparently,\Nfairies and logic don't mix.
+Dialogue: 0,0:07:43.89,0:07:45.65,Default,,0,0,0,,Tecna, no one blames you.
+Dialogue: 0,0:07:45.73,0:07:47.61,Default,,0,0,0,,Do they blame you, huh?
+Dialogue: 0,0:07:49.25,0:07:51.45,Default,,0,0,0,,Look, maybe we could use\Na technical charm.
+Dialogue: 0,0:07:51.53,0:07:53.93,Default,,0,0,0,,After all, they've always\Nhelped us in the past.
+Dialogue: 0,0:07:54.01,0:07:57.13,Default,,0,0,0,,Now that you mention it, I do know\Nof something that might help.
+Dialogue: 0,0:07:58.17,0:07:59.85,Default,,0,0,0,,Let me log in.
+Dialogue: 0,0:08:02.73,0:08:04.89,Default,,0,0,0,,DEVICE BEEPS, BANGS FROM BEHIND
+Dialogue: 0,0:08:04.97,0:08:05.97,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:06.05,0:08:07.89,Default,,0,0,0,,What was that?
+Dialogue: 0,0:08:07.97,0:08:09.53,Default,,0,0,0,,Bloom, wait.
+Dialogue: 0,0:08:09.61,0:08:12.77,Default,,0,0,0,,I don't want to spend\Nthe rest of the day on ice again.
+Dialogue: 0,0:08:12.85,0:08:15.05,Default,,0,0,0,,Don't worry.\NI won't run out on you.
+Dialogue: 0,0:08:16.69,0:08:18.25,Default,,0,0,0,,Lady Griffin!
+Dialogue: 0,0:08:18.33,0:08:20.01,Default,,0,0,0,,Where are you going?
+Dialogue: 0,0:08:20.09,0:08:21.81,Default,,0,0,0,,To meditate.
+Dialogue: 0,0:08:21.89,0:08:24.61,Default,,0,0,0,,I must regain total control\Nof the Tower.
+Dialogue: 0,0:08:24.69,0:08:26.49,Default,,0,0,0,,Don't tell me\Nyou sent the fairies out
+Dialogue: 0,0:08:26.57,0:08:28.05,Default,,0,0,0,,just to keep the Trix busy.
+Dialogue: 0,0:08:28.13,0:08:30.93,Default,,0,0,0,,I would never needlessly\Nendanger our guests.
+Dialogue: 0,0:08:31.01,0:08:32.41,Default,,0,0,0,,Then why divide them?
+Dialogue: 0,0:08:32.49,0:08:35.05,Default,,0,0,0,,You put each girl\Nwith her worst match.
+Dialogue: 0,0:08:36.21,0:08:39.01,Default,,0,0,0,,It will either strengthen\Ntheir bond, or destroy it.
+Dialogue: 0,0:08:39.09,0:08:42.17,Default,,0,0,0,,One way or another,\Nthey'll learn something.
+Dialogue: 0,0:08:47.29,0:08:48.81,Default,,0,0,0,,LUCY GROANS IN PAIN
+Dialogue: 0,0:08:48.89,0:08:50.37,Default,,0,0,0,,Lucy, are you alright?
+Dialogue: 0,0:08:50.45,0:08:51.93,Default,,0,0,0,,Yeah. Don't worry about me.
+Dialogue: 0,0:08:52.01,0:08:54.57,Default,,0,0,0,,In that case, let's keep moving.
+Dialogue: 0,0:08:54.65,0:08:56.77,Default,,0,0,0,,- It's just that...\N- Hm?
+Dialogue: 0,0:08:56.85,0:09:00.21,Default,,0,0,0,,If we do run into trouble and you\Nwant to call the Winx for help,
+Dialogue: 0,0:09:00.29,0:09:01.89,Default,,0,0,0,,I won't get mad.
+Dialogue: 0,0:09:01.97,0:09:04.13,Default,,0,0,0,,Sure, no problem. Hm?
+Dialogue: 0,0:09:04.21,0:09:05.61,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:09:07.85,0:09:08.85,Default,,0,0,0,,Lady Griffin!
+Dialogue: 0,0:09:08.93,0:09:10.89,Default,,0,0,0,,You've come to check on us again?
+Dialogue: 0,0:09:12.29,0:09:13.69,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:09:13.77,0:09:15.57,Default,,0,0,0,,MIRTA AND LUCY SCREAM
+Dialogue: 0,0:09:16.65,0:09:18.05,Default,,0,0,0,,This is taking forever!
+Dialogue: 0,0:09:18.13,0:09:20.29,Default,,0,0,0,,When this is done,\Nthe power of the ruby coin
+Dialogue: 0,0:09:20.37,0:09:22.53,Default,,0,0,0,,will be increased substantially.
+Dialogue: 0,0:09:22.61,0:09:24.93,Default,,0,0,0,,We'll be able to detect the Trix\Nfrom a distance?
+Dialogue: 0,0:09:25.01,0:09:26.53,Default,,0,0,0,,From anywhere in the tower.
+Dialogue: 0,0:09:26.61,0:09:30.01,Default,,0,0,0,,However, the ruby won't work at all\Nuntil I finish the spell.
+Dialogue: 0,0:09:30.09,0:09:31.69,Default,,0,0,0,,Right, now we have no\Nwarning system?
+Dialogue: 0,0:09:31.77,0:09:34.65,Default,,0,0,0,,Statistically speaking, it's\Nunlikely the Trix will show up now.
+Dialogue: 0,0:09:34.73,0:09:36.13,Default,,0,0,0,,Great.
+Dialogue: 0,0:09:38.97,0:09:40.25,Default,,0,0,0,,If the Trix are on the move,
+Dialogue: 0,0:09:40.33,0:09:42.13,Default,,0,0,0,,we might miss them\Nif we're on the move too.
+Dialogue: 0,0:09:42.21,0:09:45.21,Default,,0,0,0,,But of all the places in the school,\Nwhy would they come here?
+Dialogue: 0,0:09:45.29,0:09:46.69,Default,,0,0,0,,For a coffee break, you know.
+Dialogue: 0,0:09:46.77,0:09:49.61,Default,,0,0,0,,Listen, Musa. I really think\Nwe should stay here, okay?
+Dialogue: 0,0:09:49.69,0:09:52.01,Default,,0,0,0,,And since I have the coin thingy,\NI'm in charge.
+Dialogue: 0,0:09:52.09,0:09:54.17,Default,,0,0,0,,Besides,\Nthere are comfy chairs here.
+Dialogue: 0,0:09:54.25,0:09:55.65,Default,,0,0,0,,You've completely lost it!
+Dialogue: 0,0:09:55.73,0:09:57.37,Default,,0,0,0,,We're in the middle\Nof a serious crisis
+Dialogue: 0,0:09:57.45,0:09:59.37,Default,,0,0,0,,and all you wanna do is sit there!
+Dialogue: 0,0:09:59.45,0:10:02.45,Default,,0,0,0,,And your pacing and fretting\Nis doing what, exactly?
+Dialogue: 0,0:10:02.53,0:10:04.61,Default,,0,0,0,,My way of doing things\Nis as good as anyone's.
+Dialogue: 0,0:10:04.69,0:10:06.45,Default,,0,0,0,,What if the Trix were to attack now?
+Dialogue: 0,0:10:06.53,0:10:08.61,Default,,0,0,0,,I'd be well-rested\Nand ready to fight.
+Dialogue: 0,0:10:08.69,0:10:11.69,Default,,0,0,0,,Yeah right!\NYou probably wouldn't even notice!
+Dialogue: 0,0:10:17.97,0:10:20.01,Default,,0,0,0,,Do you know where Zing went?
+Dialogue: 0,0:10:20.09,0:10:23.21,Default,,0,0,0,,They're coming out of the walls!\NThey're coming out of the walls!
+Dialogue: 0,0:10:23.29,0:10:25.61,Default,,0,0,0,,- Oh no!\N- Th-they are? Where?
+Dialogue: 0,0:10:25.69,0:10:26.77,Default,,0,0,0,,Well, no. Not yet.
+Dialogue: 0,0:10:26.85,0:10:28.61,Default,,0,0,0,,But I can't wait\Nfor 'em to try something!
+Dialogue: 0,0:10:28.69,0:10:29.69,Default,,0,0,0,,We'll show them, right?
+Dialogue: 0,0:10:29.77,0:10:31.93,Default,,0,0,0,,Layla, what do you think\Nwe should do now?
+Dialogue: 0,0:10:32.01,0:10:33.41,Default,,0,0,0,,Well, aren't Mirta and Lucy
+Dialogue: 0,0:10:33.49,0:10:35.77,Default,,0,0,0,,supposed to be\Naround here somewhere?
+Dialogue: 0,0:10:35.85,0:10:37.53,Default,,0,0,0,,Yeah, I think so.
+Dialogue: 0,0:10:37.61,0:10:39.01,Default,,0,0,0,,Let's get in touch with them.
+Dialogue: 0,0:10:39.09,0:10:41.93,Default,,0,0,0,,Maybe, maybe we could team up\Nwith them for a little while.
+Dialogue: 0,0:10:42.01,0:10:43.81,Default,,0,0,0,,Um, okay.
+Dialogue: 0,0:10:43.89,0:10:46.21,Default,,0,0,0,,Exclamo Mirta!
+Dialogue: 0,0:10:47.29,0:10:49.57,Default,,0,0,0,,Mirta! Lucy! Can you hear me?
+Dialogue: 0,0:10:50.69,0:10:52.09,Default,,0,0,0,,Come in, Mirta!
+Dialogue: 0,0:10:53.13,0:10:54.13,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:10:54.21,0:10:55.77,Default,,0,0,0,,You think they might be gone?
+Dialogue: 0,0:10:58.05,0:10:59.45,Default,,0,0,0,,I'm done.
+Dialogue: 0,0:10:59.53,0:11:01.41,Default,,0,0,0,,That's great news! Good work, girl.
+Dialogue: 0,0:11:01.49,0:11:03.81,Default,,0,0,0,,I've got them.\NThey're within range.
+Dialogue: 0,0:11:03.89,0:11:05.89,Default,,0,0,0,,Can you be more precise?
+Dialogue: 0,0:11:05.97,0:11:07.89,Default,,0,0,0,,The Trix are in the cafeteria.
+Dialogue: 0,0:11:07.97,0:11:10.45,Default,,0,0,0,,They've cornered two fairies.
+Dialogue: 0,0:11:10.53,0:11:14.57,Default,,0,0,0,,Oh no! Exclamo Stella!
+Dialogue: 0,0:11:14.65,0:11:16.37,Default,,0,0,0,,Stella! Musa! Respond, please!
+Dialogue: 0,0:11:16.45,0:11:17.85,Default,,0,0,0,,BATTLE CIRES IN BACKGROUND
+Dialogue: 0,0:11:17.93,0:11:20.45,Default,,0,0,0,,Stella! Musa! No!
+Dialogue: 0,0:11:23.89,0:11:26.01,Default,,0,0,0,,I should've been\Nan interior decorator.
+Dialogue: 0,0:11:27.01,0:11:29.29,Default,,0,0,0,,Something about this room\Nsays "home".
+Dialogue: 0,0:11:29.37,0:11:31.17,Default,,0,0,0,,It's almost too easy\Nto clean house
+Dialogue: 0,0:11:31.25,0:11:33.85,Default,,0,0,0,,when you're using Cloud Tower\Nas a weapon.
+Dialogue: 0,0:11:33.93,0:11:36.65,Default,,0,0,0,,Why stop here?\NWe're on a roll. Let's keep going.
+Dialogue: 0,0:11:36.73,0:11:38.13,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:11:44.41,0:11:45.81,Default,,0,0,0,,The Trix are gone.
+Dialogue: 0,0:11:45.89,0:11:49.09,Default,,0,0,0,,Quick, let's contact Bloom.\NShe'll get us outta this mess.
+Dialogue: 0,0:11:49.17,0:11:51.61,Default,,0,0,0,,No way!\NIf Bloom comes here to help us,
+Dialogue: 0,0:11:51.69,0:11:54.69,Default,,0,0,0,,she'll walk straight\Ninto another Trix trap.
+Dialogue: 0,0:11:54.77,0:11:56.93,Default,,0,0,0,,Yeah, well. I don't want\Nto spend the day like this!
+Dialogue: 0,0:11:57.01,0:11:59.85,Default,,0,0,0,,We're gonna find a way out of this\Nourselves. We've got to.
+Dialogue: 0,0:11:59.93,0:12:03.01,Default,,0,0,0,,Layla, what are we gonna do\Nabout Mirta and Lucy?
+Dialogue: 0,0:12:03.09,0:12:05.01,Default,,0,0,0,,We've got to meet up\Nwith Bloom right away.
+Dialogue: 0,0:12:05.09,0:12:08.73,Default,,0,0,0,,Um, sure. I guess\Nthat's a good idea. The coin!
+Dialogue: 0,0:12:08.81,0:12:10.21,Default,,0,0,0,,What is it?
+Dialogue: 0,0:12:11.81,0:12:14.29,Default,,0,0,0,,Oh, it's nothing.\NIt must have been a false alert.
+Dialogue: 0,0:12:14.37,0:12:16.69,Default,,0,0,0,,Anyway, let's try Griffin's spell.
+Dialogue: 0,0:12:16.77,0:12:19.57,Default,,0,0,0,,I'll check on Flora and Layla\Nto see if they're okay.
+Dialogue: 0,0:12:19.65,0:12:21.21,Default,,0,0,0,,Exclamo Flora!
+Dialogue: 0,0:12:21.29,0:12:24.13,Default,,0,0,0,,Exclamo Bloom!\NBloom, we've lost touch with Mirta.
+Dialogue: 0,0:12:24.21,0:12:25.85,Default,,0,0,0,,Stella and Musa are missing too.
+Dialogue: 0,0:12:25.93,0:12:26.97,Default,,0,0,0,,We've got to meet up.
+Dialogue: 0,0:12:27.05,0:12:28.57,Default,,0,0,0,,Come to Griffin's classroom.
+Dialogue: 0,0:12:28.65,0:12:30.77,Default,,0,0,0,,We've found a way to track the Trix.
+Dialogue: 0,0:12:32.93,0:12:35.93,Default,,0,0,0,,Um, Bloom. Speaking of 'which'\N- pun intended,
+Dialogue: 0,0:12:36.01,0:12:38.25,Default,,0,0,0,,we have a little activity here.
+Dialogue: 0,0:12:38.33,0:12:39.49,Default,,0,0,0,,What?
+Dialogue: 0,0:12:39.57,0:12:41.81,Default,,0,0,0,,Okay, I get it. It's not funny.
+Dialogue: 0,0:12:42.81,0:12:44.97,Default,,0,0,0,,PANICKED GASPS
+Dialogue: 0,0:12:49.85,0:12:53.09,Default,,0,0,0,,No, aah!
+Dialogue: 0,0:12:53.17,0:12:54.65,Default,,0,0,0,,Keep running!
+Dialogue: 0,0:12:58.49,0:13:00.21,Default,,0,0,0,,PANICKED CRIES
+Dialogue: 0,0:13:07.41,0:13:09.45,Default,,0,0,0,,Come on! Let's keep going!
+Dialogue: 0,0:13:20.21,0:13:21.97,Default,,0,0,0,,Aah!
+Dialogue: 0,0:13:22.05,0:13:23.45,Default,,0,0,0,,What happened?
+Dialogue: 0,0:13:23.53,0:13:26.09,Default,,0,0,0,,It's the Trix.\NYou've got to help us!
+Dialogue: 0,0:13:26.17,0:13:27.89,Default,,0,0,0,,But, what happened to the others?
+Dialogue: 0,0:13:27.97,0:13:29.17,Default,,0,0,0,,They've all been captured.
+Dialogue: 0,0:13:29.25,0:13:31.21,Default,,0,0,0,,They're trapped\Nin the walls of Cloud Tower.
+Dialogue: 0,0:13:31.29,0:13:32.45,Default,,0,0,0,,They caught us by surprise.
+Dialogue: 0,0:13:32.53,0:13:35.29,Default,,0,0,0,,The Trix changed their tactics.\NFirst, they'll delete us.
+Dialogue: 0,0:13:35.37,0:13:38.25,Default,,0,0,0,,Then they'll seize the Codex without\Nhaving to fight us all at once.
+Dialogue: 0,0:13:38.33,0:13:39.61,Default,,0,0,0,,What do you mean by 'Codex?'
+Dialogue: 0,0:13:39.69,0:13:42.25,Default,,0,0,0,,Never mind that!\NWhat do you mean by, "delete us?"
+Dialogue: 0,0:13:42.33,0:13:44.29,Default,,0,0,0,,Forget you've heard\Neither of those words.
+Dialogue: 0,0:13:44.37,0:13:46.97,Default,,0,0,0,,I knew it! We shouldn't have relied\Non your technical charm.
+Dialogue: 0,0:13:47.05,0:13:49.01,Default,,0,0,0,,It gave them all the time\Nthey needed.
+Dialogue: 0,0:13:49.09,0:13:51.57,Default,,0,0,0,,Hey! It was your idea, remember?
+Dialogue: 0,0:13:51.65,0:13:54.61,Default,,0,0,0,,Is there any way\Nwe can rescue everyone?
+Dialogue: 0,0:13:57.29,0:14:01.05,Default,,0,0,0,,Almost. I've almost regained\Ntotal control over Cloud Tower.
+Dialogue: 0,0:14:01.13,0:14:02.73,Default,,0,0,0,,Just a bit more time...
+Dialogue: 0,0:14:06.69,0:14:08.97,Default,,0,0,0,,Don't you worry, now.\NWe're all safe here.
+Dialogue: 0,0:14:09.05,0:14:12.17,Default,,0,0,0,,We can keep an eye\Non the Trix with Tecna's charm.
+Dialogue: 0,0:14:12.25,0:14:13.89,Default,,0,0,0,,What charm?
+Dialogue: 0,0:14:13.97,0:14:14.97,Default,,0,0,0,,Tecna!
+Dialogue: 0,0:14:15.05,0:14:16.41,Default,,0,0,0,,Huh! The monitor!
+Dialogue: 0,0:14:19.13,0:14:20.25,Default,,0,0,0,,What is it?
+Dialogue: 0,0:14:20.33,0:14:22.41,Default,,0,0,0,,Forget your toys.
+Dialogue: 0,0:14:22.49,0:14:26.13,Default,,0,0,0,,Yeah. Try using your eyes!
+Dialogue: 0,0:14:26.21,0:14:29.89,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:14:29.97,0:14:32.73,Default,,0,0,0,,Come on, now. Give up.
+Dialogue: 0,0:14:32.81,0:14:34.49,Default,,0,0,0,,You don't stand a chance.
+Dialogue: 0,0:14:34.57,0:14:37.25,Default,,0,0,0,,We're aware of the odds, thank you.
+Dialogue: 0,0:14:37.33,0:14:39.97,Default,,0,0,0,,But still, I'm gonna bet\Non the power of Winx.
+Dialogue: 0,0:14:40.05,0:14:41.89,Default,,0,0,0,,You ready, Bloom?
+Dialogue: 0,0:14:41.97,0:14:43.85,Default,,0,0,0,,Transform, Magic Winx!
+Dialogue: 0,0:14:43.93,0:14:48.37,Default,,0,0,0,,#WINX THEME
+Dialogue: 0,0:15:22.89,0:15:24.69,Default,,0,0,0,,LIGHT CHUCKLING
+Dialogue: 0,0:15:24.77,0:15:27.09,Default,,0,0,0,,PANTING
+Dialogue: 0,0:15:27.17,0:15:29.81,Default,,0,0,0,,Well, Flora. It sure sounds like\Ntrouble up ahead.
+Dialogue: 0,0:15:29.89,0:15:32.41,Default,,0,0,0,,You don't think the Trix\Nhave found Bloom and Tecna, do you?
+Dialogue: 0,0:15:32.49,0:15:34.21,Default,,0,0,0,,No. Bloom has a ruby coin.
+Dialogue: 0,0:15:34.29,0:15:36.89,Default,,0,0,0,,She'd know if anyone\Nwas going to crash their party.
+Dialogue: 0,0:15:36.97,0:15:37.97,Default,,0,0,0,,What was that?
+Dialogue: 0,0:15:38.05,0:15:39.57,Default,,0,0,0,,I'm worried.
+Dialogue: 0,0:15:39.65,0:15:42.21,Default,,0,0,0,,Yeah. We ought to go check it out.
+Dialogue: 0,0:15:42.29,0:15:44.41,Default,,0,0,0,,I doubt I could be much help...
+Dialogue: 0,0:15:44.49,0:15:46.17,Default,,0,0,0,,Well, I'll go.
+Dialogue: 0,0:15:47.37,0:15:49.29,Default,,0,0,0,,You sure you're not coming?
+Dialogue: 0,0:15:50.97,0:15:52.09,Default,,0,0,0,,I'm coming, Bloom.
+Dialogue: 0,0:15:52.17,0:15:54.57,Default,,0,0,0,,I'm coming\Nand heck's coming with me.
+Dialogue: 0,0:15:54.65,0:15:55.65,Default,,0,0,0,,Zing...
+Dialogue: 0,0:15:55.73,0:15:57.25,Default,,0,0,0,,What are we doing? Zing is right.
+Dialogue: 0,0:15:57.33,0:15:59.33,Default,,0,0,0,,Yes. We have to help Bloom.
+Dialogue: 0,0:16:10.13,0:16:11.53,Default,,0,0,0,,Tecna, how's your leg?
+Dialogue: 0,0:16:11.61,0:16:14.61,Default,,0,0,0,,Don't worry about me.\NJust go. I'll back you up.
+Dialogue: 0,0:16:15.69,0:16:17.85,Default,,0,0,0,,All three of us against Bloom?\NThis is getting old.
+Dialogue: 0,0:16:17.93,0:16:19.13,Default,,0,0,0,,She's all yours, if you want?
+Dialogue: 0,0:16:19.21,0:16:20.61,Default,,0,0,0,,We'll be rooting for you.
+Dialogue: 0,0:16:20.69,0:16:21.85,Default,,0,0,0,,Okay, that'll be fun.
+Dialogue: 0,0:16:21.93,0:16:24.25,Default,,0,0,0,,Oh yeah? Heat wave!
+Dialogue: 0,0:16:25.33,0:16:27.89,Default,,0,0,0,,Gloomix perfect storm.
+Dialogue: 0,0:16:27.97,0:16:29.37,Default,,0,0,0,,Ah!
+Dialogue: 0,0:16:29.45,0:16:33.37,Default,,0,0,0,,How do you like your Winx, girls?\NDeep fried or extra crispy?
+Dialogue: 0,0:16:33.45,0:16:34.93,Default,,0,0,0,,Tecna, run!
+Dialogue: 0,0:16:37.05,0:16:39.25,Default,,0,0,0,,Maybe we can hook up\Nwith the others.
+Dialogue: 0,0:16:40.25,0:16:42.61,Default,,0,0,0,,Their propulsion\Nhas a greater torque ratio.
+Dialogue: 0,0:16:42.69,0:16:44.09,Default,,0,0,0,,English, Tecna!
+Dialogue: 0,0:16:44.17,0:16:45.69,Default,,0,0,0,,They're faster than we are!
+Dialogue: 0,0:16:45.77,0:16:47.17,Default,,0,0,0,,That's right, Bloom.
+Dialogue: 0,0:16:47.25,0:16:50.13,Default,,0,0,0,,This time,\Nwe will finish what we started.
+Dialogue: 0,0:16:50.21,0:16:52.89,Default,,0,0,0,,Bloom, keep clear of them\Njust a little longer.
+Dialogue: 0,0:16:52.97,0:16:54.85,Default,,0,0,0,,I'm trying.
+Dialogue: 0,0:16:54.93,0:16:56.33,Default,,0,0,0,,Perfect storm!
+Dialogue: 0,0:16:56.41,0:16:58.81,Default,,0,0,0,,There's no room\Nto dodge the attack.
+Dialogue: 0,0:16:58.89,0:17:00.01,Default,,0,0,0,,Argh!
+Dialogue: 0,0:17:01.89,0:17:02.89,Default,,0,0,0,,What is this?
+Dialogue: 0,0:17:02.97,0:17:04.45,Default,,0,0,0,,We've got to stop.
+Dialogue: 0,0:17:08.09,0:17:09.97,Default,,0,0,0,,Griffin... argh!
+Dialogue: 0,0:17:13.97,0:17:15.49,Default,,0,0,0,,They're gone.
+Dialogue: 0,0:17:15.57,0:17:18.73,Default,,0,0,0,,If we'd kicked into gear sooner,\Nwe wouldn't be too late.
+Dialogue: 0,0:17:18.81,0:17:20.49,Default,,0,0,0,,Relax, guys. We're okay.
+Dialogue: 0,0:17:20.57,0:17:23.49,Default,,0,0,0,,Griffin regained control\Nof the Tower at the last minute.
+Dialogue: 0,0:17:23.57,0:17:25.13,Default,,0,0,0,,It's over.
+Dialogue: 0,0:17:25.21,0:17:27.17,Default,,0,0,0,,Nothing's happening.
+Dialogue: 0,0:17:27.25,0:17:29.49,Default,,0,0,0,,Griffin...\NShe's gonna pay for this!
+Dialogue: 0,0:17:30.65,0:17:33.69,Default,,0,0,0,,She must have a spell we don't.\NWe'll never control the Tower now.
+Dialogue: 0,0:17:33.77,0:17:35.53,Default,,0,0,0,,It's always about control with you.
+Dialogue: 0,0:17:35.61,0:17:38.45,Default,,0,0,0,,Whatever happened\Nto good old-fashioned chaos?
+Dialogue: 0,0:17:38.53,0:17:42.81,Default,,0,0,0,,Stormy's right. If we cannot\Ncontrol the Tower, no one will.
+Dialogue: 0,0:17:45.25,0:17:47.37,Default,,0,0,0,,Liberato!
+Dialogue: 0,0:17:49.05,0:17:50.05,Default,,0,0,0,,You OK?
+Dialogue: 0,0:17:50.13,0:17:52.09,Default,,0,0,0,,- Stella, Musa, are you alright?\N- Stella!
+Dialogue: 0,0:17:52.17,0:17:53.17,Default,,0,0,0,,You okay, Musa?
+Dialogue: 0,0:17:53.25,0:17:54.85,Default,,0,0,0,,I'm going to free the witches.
+Dialogue: 0,0:17:54.93,0:17:57.45,Default,,0,0,0,,You fairies better stick together.
+Dialogue: 0,0:18:07.69,0:18:09.09,Default,,0,0,0,,Oh, now what?
+Dialogue: 0,0:18:09.17,0:18:11.81,Default,,0,0,0,,I could've sworn\Nthere was a door here this morning.
+Dialogue: 0,0:18:11.89,0:18:13.53,Default,,0,0,0,,Is that your door?
+Dialogue: 0,0:18:21.25,0:18:22.69,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:18:25.61,0:18:27.01,Default,,0,0,0,,The Tower's going nuts!
+Dialogue: 0,0:18:27.09,0:18:29.29,Default,,0,0,0,,Guys, we've got to get outta here.
+Dialogue: 0,0:18:30.73,0:18:33.09,Default,,0,0,0,,ALL SCREAM
+Dialogue: 0,0:18:42.25,0:18:43.73,Default,,0,0,0,,Great. We made it out.
+Dialogue: 0,0:18:43.81,0:18:45.33,Default,,0,0,0,,Griffin is powerless now,
+Dialogue: 0,0:18:45.41,0:18:48.05,Default,,0,0,0,,but how are we gonna\Nfind the Codex?
+Dialogue: 0,0:18:48.13,0:18:49.93,Default,,0,0,0,,That's easy.
+Dialogue: 0,0:18:50.01,0:18:52.09,Default,,0,0,0,,Why didn't our Gloomix\Naffect that spire?
+Dialogue: 0,0:18:52.17,0:18:53.97,Default,,0,0,0,,It's got to be the Codex!
+Dialogue: 0,0:18:54.05,0:18:55.97,Default,,0,0,0,,Well, let's go find out!
+Dialogue: 0,0:18:59.77,0:19:01.73,Default,,0,0,0,,Stay together. Come on!
+Dialogue: 0,0:19:01.81,0:19:04.09,Default,,0,0,0,,Ah! Phew! That was close!
+Dialogue: 0,0:19:05.13,0:19:07.41,Default,,0,0,0,,Ahh. Ideas, anyone?
+Dialogue: 0,0:19:07.49,0:19:10.25,Default,,0,0,0,,Well, the teachers said\Nthe spires were like branches...
+Dialogue: 0,0:19:10.33,0:19:13.49,Default,,0,0,0,,And trees grow their fruit way up\Nhigh to keep them from predators.
+Dialogue: 0,0:19:13.57,0:19:15.33,Default,,0,0,0,,I have no clue\Nwhat you're talking about.
+Dialogue: 0,0:19:15.41,0:19:18.53,Default,,0,0,0,,The Codex is the fruit.\NThe Trix must know where it is.
+Dialogue: 0,0:19:18.61,0:19:20.01,Default,,0,0,0,,We'd better hurry.
+Dialogue: 0,0:19:25.21,0:19:28.05,Default,,0,0,0,,It's like someone\Nleft a nice present just for us.
+Dialogue: 0,0:19:28.13,0:19:30.41,Default,,0,0,0,,What are we waiting for?\NLet's open it!
+Dialogue: 0,0:19:36.13,0:19:37.97,Default,,0,0,0,,Who dares stand in our way?
+Dialogue: 0,0:19:38.05,0:19:40.53,Default,,0,0,0,,I am Discorda,\NPixie of Cloud Tower.
+Dialogue: 0,0:19:40.61,0:19:42.45,Default,,0,0,0,,Go away, riff-raff!
+Dialogue: 0,0:19:42.53,0:19:44.09,Default,,0,0,0,,Wait! Leave that Pixie alone!
+Dialogue: 0,0:19:47.61,0:19:49.41,Default,,0,0,0,,Guys, the Trix are still\Ntoo strong for us.
+Dialogue: 0,0:19:49.49,0:19:51.01,Default,,0,0,0,,We'll have to use convergence magic.
+Dialogue: 0,0:19:51.09,0:19:52.09,Default,,0,0,0,,All of us?
+Dialogue: 0,0:19:52.17,0:19:55.21,Default,,0,0,0,,Stella, there really is no time\Nto debate this, okay?
+Dialogue: 0,0:19:55.29,0:19:56.69,Default,,0,0,0,,Go Winx!
+Dialogue: 0,0:19:59.17,0:20:02.45,Default,,0,0,0,,No way. We cannot allow them\Nto finish that spell.
+Dialogue: 0,0:20:02.53,0:20:05.17,Default,,0,0,0,,And I cannot allow you\Nto mess with them.
+Dialogue: 0,0:20:08.93,0:20:10.77,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:20:10.85,0:20:11.85,Default,,0,0,0,,- Ready?\N- Okay.
+Dialogue: 0,0:20:11.93,0:20:13.85,Default,,0,0,0,,Let's blast those three\Nright off the Tower.
+Dialogue: 0,0:20:13.93,0:20:15.41,Default,,0,0,0,,Let's make them prisoners.
+Dialogue: 0,0:20:15.49,0:20:17.57,Default,,0,0,0,,Maybe one of us\Nshould stay on defense.
+Dialogue: 0,0:20:17.65,0:20:19.53,Default,,0,0,0,,Oh no! What should we do?
+Dialogue: 0,0:20:27.85,0:20:31.65,Default,,0,0,0,,This is it, guys. It's now or never.\NCome on! Converge!
+Dialogue: 0,0:20:35.05,0:20:36.09,Default,,0,0,0,,Oh!
+Dialogue: 0,0:20:36.17,0:20:38.37,Default,,0,0,0,,There's no way\Nfairy magic can hurt us.
+Dialogue: 0,0:20:38.45,0:20:41.49,Default,,0,0,0,,I dunno...\Nthat spell looks pretty powerful!
+Dialogue: 0,0:20:45.09,0:20:46.69,Default,,0,0,0,,Guys, something's not right.
+Dialogue: 0,0:20:46.77,0:20:48.73,Default,,0,0,0,,I feel...Strange.
+Dialogue: 0,0:20:48.81,0:20:50.69,Default,,0,0,0,,It's like I'm losing control.
+Dialogue: 0,0:20:50.77,0:20:53.61,Default,,0,0,0,,Have we even decided what\Nthis spell is gonna do, in the end?
+Dialogue: 0,0:20:53.69,0:20:55.81,Default,,0,0,0,,Oh no, it's not working!
+Dialogue: 0,0:20:58.97,0:21:01.13,Default,,0,0,0,,THE TRIX GASP
+Dialogue: 0,0:21:01.21,0:21:05.97,Default,,0,0,0,,THE WINX ALL SCREAM
+Dialogue: 0,0:21:06.05,0:21:07.57,Default,,0,0,0,,Noooo!
+Dialogue: 0,0:21:13.33,0:21:15.33,Default,,0,0,0,,ICY CHUCKLES
+Dialogue: 0,0:21:20.85,0:21:22.85,Default,,0,0,0,,And the Trix rule again!
+Dialogue: 0,0:21:28.17,0:21:30.89,Default,,0,0,0,,The Winx have lost.\NThey're walking away.
+Dialogue: 0,0:21:30.97,0:21:33.09,Default,,0,0,0,,They're lucky\Nto be able to walk at all
+Dialogue: 0,0:21:33.17,0:21:35.65,Default,,0,0,0,,after that\Nconvergence spell backfired!
+Dialogue: 0,0:21:35.73,0:21:38.45,Default,,0,0,0,,Yes. But now Darkar\Nis more powerful than ever.
+Dialogue: 0,0:21:38.53,0:21:40.65,Default,,0,0,0,,It's a sad day for all who live...
+Dialogue: 0,0:21:49.01,0:21:50.33,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:21:51.77,0:21:54.13,Default,,0,0,0,,In our next episode of Winx Club:
+Dialogue: 0,0:21:54.21,0:21:57.57,Default,,0,0,0,,The fairies find themselves\Nfaced with a new enemy,
+Dialogue: 0,0:21:57.65,0:22:01.77,Default,,0,0,0,,it's Bloom herself,\Nunder Lord Darkar's control.
+Dialogue: 0,0:22:01.85,0:22:04.09,Default,,0,0,0,,She attacks the magic archive,
+Dialogue: 0,0:22:04.17,0:22:08.45,Default,,0,0,0,,it's up to the Pixies and the Winx\Nto make a last stand.
